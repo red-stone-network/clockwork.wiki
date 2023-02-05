@@ -6,11 +6,11 @@ Clockwork has a very simple UI. It's one screen for the app, with a navbar that 
 Left-click on an app on the navbar to open it. To uninstall an app downloaded through the App Store, double-click the app.
 
 ### APPS
-The Settings app is where you add themes currently. You can upload or remove a theme, or factory reset Clockwork.
+The Settings app basically is only for factory resets right now.
 
 The About app simply lists the current version and some useful links.
 
-The App Store app allows you to download new apps to use with Clockwork. You can download one from a curated list, or you can import your own!
+The Store app allows you to download new apps and themes to use with Clockwork. You can download one from a curated list, or you can import your own!
 
 ***
 ##### RISKS OF CUSTOM APPS
