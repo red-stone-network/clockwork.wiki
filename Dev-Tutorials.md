@@ -1,3 +1,3 @@
-Hey you! Yes, **you!** Do you want to make an app for Clockwork? No? Well too damn bad, because you're gonna anyway! How can I force you, you may ask? Well, I have your entire family held at gunpoint! If you don't make an app in the next 24 hours, you can probably guess what's going to happen! :)
-
-In all seriousness, this will be finished later.
+# How to Make a Custom App
+1. Download the template. There's a folder named "app-template.js", download it.
+2. Edit the template to your liking. You can make it simply use an iframe to show a website, or you can make an actual app. It's your choice.
