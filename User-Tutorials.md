@@ -16,6 +16,6 @@ The Games app is an app with a bunch of HTML5 and Flash games. Simple.
 
 The Chat app is an app for Muenster Chat, where you can chat with other users of Clockwork (and random people on Glitch).
 
-###### *Honestly, it wouldn't surprise me if someone made a malicious app, so please be mindful of what you install. I'm not responsible for what happens when you load a custom app.
+_*Honestly, it wouldn't surprise me if someone made a malicious app, so please be mindful of what you install. I'm not responsible for what happens when you load a custom app._
 
 
