@@ -5,9 +5,13 @@ You can import custom apps in the App Store.
 ***
 ### UNFINISHED FEATURES AHEAD!!!
 ***
-# clockwork-apps.js
-clockwork-apps.js is a script in Clockwork that makes it easier to create custom apps of any type.
+# Reference
+A reference for code stuff. Anything in underscores is optional.
 
-`appButton({url, backgroundColor})` [CLASS] [v0.14.0+]
+`installAppV2(url)` [FUNCTION] [v0.14.0+]
+
+Opens an app installation prompt to install a script. It will warn the user about security risks before installing.
+
+`new appButton({url, backgroundColor})` [CLASS] [v0.?.0+]
 
 Creates an app button. 
