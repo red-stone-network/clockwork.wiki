@@ -1,0 +1,1 @@
+This is for troubleshooting for v2. For v1 troubleshooting, go to [this page.](https://github.com/red-stone-network/clockwork/wiki/Troubleshooting-(v1))
