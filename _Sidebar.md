@@ -8,5 +8,7 @@
 
 ### v1
 [Plugin Creation](https://github.com/red-stone-network/clockwork/wiki/Plugin-Creations-(formerly-App-Creation))
+
 [Troubleshooting](https://github.com/red-stone-network/clockwork/wiki/Troubleshooting-(v1))
+
 [User Guides](https://github.com/red-stone-network/clockwork/wiki/User-Tutorials)
