@@ -1,6 +1,11 @@
+> ---
+> # Warning: Work in Progress
+> This page is a work in progress! Info may change or be inaccurate, so be ready.
+> ________
+
 ## Creating an App
 Apps work by simply embedding a webpage inside Clockwork. Apps are written in JSON and are really easy to make:
-```
+```json
 {
   "name": "Example",
   "desc": "An example app",
@@ -36,3 +41,36 @@ Add permissions here. If not given, it will give no permissions. Valid permissio
 **change-settings** - allow changeClockworkSetting()
 
 **unsafe-permissions** - allow clockworkEval(), clockworkFactoryReset(), clockworkInstallPlugin()
+
+## Communicating with Clockwork
+Clockwork has lots of cool functions for apps to use, but you might be wondering how you're supposed to be able to use them. Well, we've made a JS library which will hopefully make your life way easier. To add it to your app, put this in the `<head>` element.:
+
+```html
+<script src="https://cdn.jsdelivr.net/gh/red-stone-network/clockwork@clockwork.js/clockwork.js"></script>
+```
+
+To start, you'll need to create a new Clockwork communicator:
+```js
+const cw = new Clockwork()
+```
+Then, you can use all the functions of Clockwork from there (if your app has the permissions for it).
+
+### Example: Install an app if able, otherwise notify user
+```js
+const cw = new Clockwork();
+
+if (cw.isEmbedded) {
+  cw.installApp("https://example.com/app.json");
+} else {
+  alert("You aren't using Clockwork!");
+};
+```
+
+### Example: Send a notification with the contents of a prompt
+```js
+const cw = new Clockwork();
+
+if (cw.isEmbedded) {
+  cw.sendNotification("Hello world!", prompt("Type a message."));
+}
+```
