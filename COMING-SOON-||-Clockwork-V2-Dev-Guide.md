@@ -21,7 +21,7 @@ Apps work by simply embedding a webpage inside Clockwork. Apps are written in JS
 ### ``name`` (required)
 The name of your app.
 ### ``desc``
-A short description. Will get cut off after 128 characters.
+A short description. Required for apps on the Clockwork app store.
 ### ``url`` (required)
 The url to the app.
 ### ``encodedUrl`` (required)
@@ -29,7 +29,7 @@ If encoded with ClockworkEncode (found in Settings > Developer Tools) set to tru
 ### ``icon`` (required)
 The url to the icon image. Images should be square.
 ### ``author``
-The creator of the app. This is required to be your username if uploading to the Clockwork App Store.
+The creator of the app. This is required to be your username if uploading to the Clockwork app store.
 ### ``version`` 
 The version of your app.
 ### ``permissions`` 
