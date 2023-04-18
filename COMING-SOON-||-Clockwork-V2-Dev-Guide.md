@@ -49,7 +49,7 @@ Add permissions here. If not given, it will give no permissions. Valid permissio
 Clockwork has lots of cool functions for apps to use, but you might be wondering how you're supposed to be able to use them. Well, we've made a JS library which will hopefully make your life way easier. To add it to your app, put this in the `<head>` element.:
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/red-stone-network/clockwork@clockwork.js/clockwork.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/red-stone-network/clockwork@main/clockwork.js"></script>
 ```
 
 To start, you'll need to create a new Clockwork communicator:
@@ -70,7 +70,7 @@ if (cw.isEmbedded) {
 ```
 **NOTE:** cw.isEmbedded cannot tell if it is embedded in Clockwork or another website.
 
-### Example: Send a notification with the contents of a prompt
+### Preview example [not functional as of right now]: Send a notification with the contents of a prompt
 ```js
 const cw = new Clockwork();
 
