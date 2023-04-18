@@ -12,6 +12,7 @@ Apps work by simply embedding a webpage inside Clockwork. Apps are written in JS
   "url": "urlhere.com",
   "encodedUrl": "yes",
   "icon": "https://redstone-nw.netlify.app/assets/icon.png",
+  "author": "TestAcc",
   "version": "v1.0.0",
   "permissions": []
 }
@@ -27,6 +28,8 @@ The url to the app.
 If encoded with ClockworkEncode (found in Settings > Developer Tools) set to true/yes, otherwise set to false/no
 ### ``icon`` (required)
 The url to the icon image. Images should be square.
+### ``author``
+The creator of the app. This is required to be your username if uploading to the Clockwork App Store.
 ### ``version`` 
 The version of your app.
 ### ``permissions`` 
