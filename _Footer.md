@@ -1,1 +1,1 @@
-Footer here lol
+_Clockwork © 2022 Redstone Network_
