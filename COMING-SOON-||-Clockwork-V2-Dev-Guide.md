@@ -32,15 +32,15 @@ The version of your app.
 ### ``permissions`` 
 Add permissions here. If not given, it will give no permissions. Valid permissions are:
 
-**notifications** - allow sendClockworkNotification(), addClockworkPanel(), editClockworkPanel(), deleteClockworkPanel(), getClockworkPanels()
+**notifications** - allow sendNotification(), addPanel(), editPanel(), deletePanel(), getPanels()
 
-**install-apps** - allow installClockworkApp(), uninstallClockworkApp()
+**installApps** - allow installApp(), uninstallApp()
 
-**install-themes** - allow installClockworkTheme(), uninstallClockworkTheme()
+**install-themes** - allow installTheme(), uninstallTheme()
 
-**change-settings** - allow changeClockworkSetting()
+**change-settings** - allow changeSetting()
 
-**unsafe-permissions** - allow clockworkEval(), clockworkFactoryReset(), clockworkInstallPlugin()
+**unsafe-permissions** - allow unsafeEval(), factoryReset(), installPlugin()
 
 ## Communicating with Clockwork
 Clockwork has lots of cool functions for apps to use, but you might be wondering how you're supposed to be able to use them. Well, we've made a JS library which will hopefully make your life way easier. To add it to your app, put this in the `<head>` element.:
@@ -65,6 +65,7 @@ if (cw.isEmbedded) {
   alert("You aren't using Clockwork!");
 };
 ```
+**NOTE:** cw.isEmbedded cannot tell if it is embedded in Clockwork or another website.
 
 ### Example: Send a notification with the contents of a prompt
 ```js
