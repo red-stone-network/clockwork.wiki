@@ -35,21 +35,21 @@ The version of your app.
 ### ``permissions`` 
 Add permissions here. If not given, it will give no permissions. Valid permissions are:
 
-**notifications** - allow sendNotification(), addPanel(), editPanel(), deletePanel(), getPanels()
+**notifications** - allow sendNotification(), addPanel(), editPanel(), deletePanel(), getPanels() [IN DEVELOPMENT]
 
-**installApps** - allow installApp(), uninstallApp()
+**installApp** - allow installApp()
 
-**install-themes** - allow installTheme(), uninstallTheme()
+**installTheme** - allow installTheme() [IN DEVELOPMENT]
 
-**change-settings** - allow changeSetting()
+**changeSetting** - allow changeSetting() [IN DEVELOPMENT]
 
-**unsafe-permissions** - allow unsafeEval(), factoryReset(), installPlugin()
+**unsafePermissions** - allow unsafeEval(), factoryReset(), installPlugin() [IN DEVELOPMENT]
 
 ## Communicating with Clockwork
 Clockwork has lots of cool functions for apps to use, but you might be wondering how you're supposed to be able to use them. Well, we've made a JS library which will hopefully make your life way easier. To add it to your app, put this in the `<head>` element.:
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/red-stone-network/clockwork@main/clockwork.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/red-stone-network/clockwork@latest/clockwork.js"></script>
 ```
 
 To start, you'll need to create a new Clockwork communicator:
@@ -58,7 +58,7 @@ const cw = new Clockwork()
 ```
 Then, you can use all the functions of Clockwork from there (if your app has the permissions for it).
 
-### Example: Install an app if able, otherwise notify user
+### Example: Install an app if embedded, otherwise notify user
 ```js
 const cw = new Clockwork();
 
@@ -75,6 +75,21 @@ if (cw.isEmbedded) {
 const cw = new Clockwork();
 
 if (cw.isEmbedded) {
-  cw.sendNotification("Hello world!", prompt("Type a message."));
+  cw.sendNotification(prompt("Type a message."));
 }
 ```
+
+## Troubleshooting Errors
+### `Failed to fetch` or `NetworkError when attempting to fetch resource.`
+The website that you're hosting the .json file of your app on are not giving the correct `Content-Type` headers. Make sure it's set to `application/json`, or if you don't know how to do that, try hosting it one one of these services:
+
+[Github Pages](https://pages.github.com/)
+
+[Github Gist](https://gist.github.com/)
+
+[JSDelivr's Github CDN (used by Redstone Network)](https://www.jsdelivr.com/?docs=gh)
+
+### General troubleshooting stuff
+- Try purging the cache of the clockwork.js script [here](https://www.jsdelivr.com/tools/purge).
+- Try removing and re-adding the `script` tag for clockwork.js.
+- If that doesn't work, ask for help in the Discussions tab or in the Discord.
