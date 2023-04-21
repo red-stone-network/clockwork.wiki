@@ -1,6 +1,8 @@
 > ---
 > # Warning: Work in Progress
 > This page is a work in progress! Info may change or be inaccurate, so be ready.
+>
+> You can easily find important update notes for Clockwork in the #beta-announcements channel of the Redstone Network Discord server.
 > ________
 
 ## Creating an App
