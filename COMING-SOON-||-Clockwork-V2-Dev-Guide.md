@@ -72,7 +72,7 @@ if (cw.isEmbedded) {
 ```
 **NOTE:** cw.isEmbedded cannot tell if it is embedded in Clockwork or another website.
 
-### Preview example [not functional as of right now]: Send a notification with the contents of a prompt
+### Example: Send a notification with the contents of a prompt
 ```js
 const cw = new Clockwork();
 
