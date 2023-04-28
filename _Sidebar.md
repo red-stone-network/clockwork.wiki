@@ -1,6 +1,9 @@
 [Home](https://github.com/red-stone-network/clockwork/wiki)
 
 ### v2
+[User Guide](https://github.com/red-stone-network/clockwork/wiki/User-Guide)
+> [Use an Ultraviolet proxy with Clockwork apps](https://github.com/red-stone-network/clockwork/wiki/User-Guide#use-an-ultraviolet-proxy-with-clockwork-apps)
+
 [Developer Guide](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide)
 > [Creating an App](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide#creating-an-app)
 >
