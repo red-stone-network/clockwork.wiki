@@ -85,6 +85,8 @@ if (cw.isEmbedded) {
 }
 ```
 
+There's plenty more you can do with clockwork.js! You can look [here](https://github.com/red-stone-network/clockwork/wiki/clockwork.js) for a full documentation.
+
 ## Troubleshooting Errors
 ### `Failed to fetch` or `NetworkError when attempting to fetch resource.`
 The website that you're hosting the .json file of your app on are not giving the correct `Content-Type` headers. Make sure it's set to `application/json`, or if you don't know how to do that, try hosting it one one of these services:
