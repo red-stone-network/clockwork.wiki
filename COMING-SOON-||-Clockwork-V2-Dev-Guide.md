@@ -95,7 +95,9 @@ The website that you're hosting the .json file of your app on are not giving the
 
 [Github Gist](https://gist.github.com/)
 
-[JSDelivr's Github CDN (used by Redstone Network)](https://www.jsdelivr.com/?docs=gh)
+[JSDelivr (through github repo)](https://www.jsdelivr.com/?docs=gh)
+
+[Allgit (through github repo)](https://allgit.rk1.us/)
 
 ### General troubleshooting stuff
 - Try purging the cache of the clockwork.js script [here](https://www.jsdelivr.com/tools/purge).
