@@ -12,10 +12,11 @@ Apps work by simply embedding a webpage inside Clockwork. Apps are written in JS
   "name": "Example",
   "desc": "An example app",
   "url": "urlhere.com",
-  "encodedUrl": "yes",
+  "encodedUrl": "no",
   "icon": "https://redstone-nw.netlify.app/assets/icon.png",
-  "author": "TestAcc",
+  "author": "You",
   "version": "v1.0.0",
+  "finderTerms": ["term","cool","epic"],
   "permissions": []
 }
 ```
@@ -34,6 +35,8 @@ The url to the icon image. Images should be square.
 The creator of the app. This is required to be your username if uploading to the Clockwork app store.
 ### ``version`` 
 The version of your app.
+### ``finderTerms`` 
+An array containing alternative searchable text for the Finder tool.
 ### ``permissions`` 
 Add permissions here. If not given, it will give no permissions. Valid permissions are:
 
