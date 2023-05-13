@@ -51,10 +51,10 @@ Add permissions here. If not given, it will give no permissions. Valid permissio
 **unsafePermissions** - allow unsafeEval(), factoryReset(), installPlugin() [IN DEVELOPMENT]
 
 ## Communicating with Clockwork
-Clockwork has lots of cool functions for apps to use, but you might be wondering how you're supposed to be able to use them. Well, we've made a JS library which will hopefully make your life way easier. To add it to your app, put one of theses in the `<head>` element.:
+Clockwork has lots of cool functions for apps to use, but you might be wondering how you're supposed to be able to use them. Well, we've made a JS library which will hopefully make your life way easier. To add it to your app, put one of theses in the `<body>` element.:
 
 ```html
-<script src="https://cdn.jsdelivr.net/gh/red-stone-network/clockwork@latest/clockwork.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/red-stone-network/clockwork@main/clockwork.js"></script>
 ```
 
 ```html
