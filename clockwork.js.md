@@ -8,8 +8,8 @@
 # ``class Clockwork``
 The class that contains all the functions of Clockwork.
 
-# ``Clockwork.isEmbedded``
-Returns true if embedded, and false if not. Currently cannot check if it is embedded in Clockwork.
+# ``Clockwork.isInClockwork``
+Returns true if an ID has been received and the website is embedded, and false otherwise. May take some time to update from false to true at the start, as ID receiving is not instant.
 
 # ``Clockwork.installApp(string: url)``
 `permission: installApp`
@@ -25,3 +25,7 @@ Sends a prompt to Clockwork, asking if the user wants to install an theme. Simil
 `permission: notifications`
 
 Sends a notification to Clockwork, with the title being the title of your app.
+
+# ``Clockwork.isEmbedded`` ``DEPRECATED``
+### THIS PROPERTY IS DEPRECATED AND IS ONLY KEPT FOR COMPATIBILITY PURPOSES! Please use Clockwork.isInClockwork for future projects.
+Returns true if embedded, and false if not. Currently cannot check if it is embedded in Clockwork.
