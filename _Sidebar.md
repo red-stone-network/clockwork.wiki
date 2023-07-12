@@ -2,6 +2,8 @@
 
 ### v2
 [User Guide](https://github.com/red-stone-network/clockwork/wiki/User-Guide)
+> [The Finder tool](https://github.com/red-stone-network/clockwork/wiki/User-Guide#the-finder-tool)
+> 
 > [Use an Ultraviolet proxy with Clockwork apps](https://github.com/red-stone-network/clockwork/wiki/User-Guide#use-an-ultraviolet-proxy-with-clockwork-apps)
 
 [Developer Guide](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide)
