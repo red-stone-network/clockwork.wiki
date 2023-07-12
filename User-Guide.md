@@ -18,4 +18,4 @@ As of 2.0.0.0-beta9, Clockwork now supports sending apps through Ultraviolet-bas
 
 If you start getting 404 errors, you need to go to the home page and visit a website first, then close and reopen the app.
 
-Also, please use your own proxy if you can - the public one often gets marked as phishing.
+Also, please use your own proxy if you can - the public one may get removed or broken at any time.
