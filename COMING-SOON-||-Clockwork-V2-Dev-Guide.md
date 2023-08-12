@@ -101,6 +101,6 @@ The website that you're hosting the .json file of your app on are not giving the
 [Allgit (through github repo)](https://allgit.rk1.us/)
 
 ### General troubleshooting stuff
-- Try purging the cache of the clockwork.js script [here](https://www.jsdelivr.com/tools/purge).
+- Try purging the cache of the clockwork.js script [here](https://www.jsdelivr.com/tools/purge) if you're using JSDelivr.
 - Try removing and re-adding the `script` tag for clockwork.js.
 - If that doesn't work, ask for help in the Discussions tab or in the Discord.
