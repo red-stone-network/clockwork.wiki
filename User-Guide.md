@@ -12,10 +12,8 @@ As of 2.0.0.0-beta9, Clockwork now supports sending apps through Ultraviolet-bas
 
 1. Go to Settings > Proxy Settings
 2. In the dropdown labeled "Proxy", select "Use an Ultraviolet proxy"
-3. If desired, add the /uv/, /service/, or /ultraviolet/ URL for a custom web proxy server. If you don't provide one, we'll use a default one.
+3. If desired, add the /uv/, /service/, or /ultraviolet/ URL for a custom web proxy server. ~~If you don't provide one, we'll use a default one.~~ We've shut down our public proxies, with no plans to return. We apologize for any inconvenience.
 
 **TIP:** To get the URL for a custom server, go to the /uv/uv.config.js file on the website. If it doesn't have one, use /service/, otherwise use the one stated there (it's not /bare/)
 
 If you start getting 404 errors, you need to go to the home page and visit a website first, then close and reopen the app.
-
-Also, please use your own proxy if you can - the public one may get removed or broken at any time.
