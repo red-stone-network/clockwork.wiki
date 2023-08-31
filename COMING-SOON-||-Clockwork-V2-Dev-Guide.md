@@ -88,6 +88,11 @@ if (cw.isEmbedded) {
 
 There's plenty more you can do with clockwork.js! You can look [here](https://github.com/red-stone-network/clockwork/wiki/clockwork.js) for a full documentation.
 
+## Best Practices
+- Try to host the icon for your app on the app's website, so users can know if it's blocked without having to download it
+- Make your apps accessible to users! We have users with dyslexia and colorblindness, and having features that make your apps easier to use for these groups does wonders for both your app and Clockwork.
+- Don't host your apps on Replit. Replit is a steaming pile of garbage for Clockwork apps most of the time - use Glitch, Render, Cyclic, Railway, or literally *anything* else.
+
 ## Troubleshooting Errors
 ### `Failed to fetch` or `NetworkError when attempting to fetch resource.`
 The website that you're hosting the .json file of your app on are not giving the correct `Content-Type` headers. Make sure it's set to `application/json`, or if you don't know how to do that, try hosting it one one of these services:
