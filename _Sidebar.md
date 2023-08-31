@@ -11,9 +11,11 @@
 >
 > [Communicating with Clockwork](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide#communicating-with-clockwork)
 >
+> [Best Practices](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide#best-practices)
+>
 > [Troubleshooting Errors](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide#troubleshooting-errors)
 
-### v1
+### v1 [DEPRECATED]
 [Plugin Creation](https://github.com/red-stone-network/clockwork/wiki/Plugin-Creations-(formerly-App-Creation))
 
 [Troubleshooting](https://github.com/red-stone-network/clockwork/wiki/Troubleshooting-(v1))
