@@ -6,14 +6,14 @@
 > 
 > [Use an Ultraviolet proxy with Clockwork apps](https://github.com/red-stone-network/clockwork/wiki/User-Guide#use-an-ultraviolet-proxy-with-clockwork-apps)
 
-[Developer Guide](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide)
-> [Creating an App](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide#creating-an-app)
+[Developer Guide](https://github.com/red-stone-network/clockwork/wiki/Clockwork-V2-Dev-Guide)
+> [Creating an App](https://github.com/red-stone-network/clockwork/wiki/Clockwork-V2-Dev-Guide#creating-an-app)
 >
-> [Communicating with Clockwork](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide#communicating-with-clockwork)
+> [Communicating with Clockwork](https://github.com/red-stone-network/clockwork/wiki/Clockwork-V2-Dev-Guide#communicating-with-clockwork)
 >
-> [Best Practices](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide#best-practices)
+> [Best Practices](https://github.com/red-stone-network/clockwork/wiki/Clockwork-V2-Dev-Guide#best-practices)
 >
-> [Troubleshooting Errors](https://github.com/red-stone-network/clockwork/wiki/COMING-SOON-%7C%7C-Clockwork-V2-Dev-Guide#troubleshooting-errors)
+> [Troubleshooting Errors](https://github.com/red-stone-network/clockwork/wiki/Clockwork-V2-Dev-Guide#troubleshooting-errors)
 
 ### v1 [DEPRECATED]
 [Plugin Creation](https://github.com/red-stone-network/clockwork/wiki/Plugin-Creations-(formerly-App-Creation))
