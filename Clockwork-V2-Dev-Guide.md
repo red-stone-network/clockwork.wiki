@@ -44,9 +44,10 @@ Add permissions here. If not given, it will give no permissions. Valid permissio
 
 **installTheme** - allow installTheme() [IN DEVELOPMENT]
 
-**changeSetting** - allow changeSetting() [IN DEVELOPMENT]
-
 **unsafePermissions** - allow unsafeEval(), factoryReset(), installPlugin() [IN DEVELOPMENT]
+
+## Sideloading your new app
+As of beta16, Clockwork now has a developer mode where you can sideload apps and themes, and run Javascript code. To enter developer mode, go to the /os/?dev=true on the Clockwork instance's website. To turn it back off, just replace true with false.
 
 ## Communicating with Clockwork
 Clockwork has lots of cool functions for apps to use, but you might be wondering how you're supposed to be able to use them. Well, we've made a JS library which will hopefully make your life way easier. To add it to your app, put one of theses in the `<body>` element.:
