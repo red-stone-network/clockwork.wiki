@@ -4,7 +4,9 @@
 > ________
 
 ## Creating an App
-Apps work by simply embedding a webpage inside Clockwork. Apps are written in JSON and are really easy to make:
+**NOTE: Creating an app requires you to have knowledge of making websites and JSON files.**
+
+Apps work by simply embedding a webpage inside Clockwork (which means you need to create a website first before you upload your app!) Once you've created the aforementioned website, you can write an app using JSON using this template:
 ```json
 {
   "name": "Example",
@@ -52,7 +54,11 @@ Add permissions here. If not given, it will give no permissions. Valid permissio
 **unsafePermissions** - allow unsafeEval(), factoryReset(), installPlugin() [IN DEVELOPMENT]
 
 ## Sideloading your new app
-As of beta16 (UNRELEASED UPDATE), Clockwork now has a developer mode where you can sideload apps and themes, and run Javascript code. To enter developer mode, go to the /os/?dev=true on the Clockwork instance's website. To turn it back off, just replace true with false.
+To sideload your new app, you need to first upload the JSON file to a website. Upload it to your website somewhere with a .json file extension.
+
+If you're on a version before beta16 (check in Settings > About Clockwork), paste this URL into your browser bar while on the /os/ page of your instance, replacing `url` with the URL of the JSON file: `javascript:promptInstallApp("url")`
+
+As of beta16 (UNRELEASED UPDATE), Clockwork now has a developer mode where you can sideload apps and themes, and run Javascript code. To enter developer mode, go to the /os/?dev=true on the Clockwork instance's website. To turn it back off, just replace true with false. Once you've turned it on, simply check Settings > Developer Mode for instructions.
 
 ## Communicating with Clockwork
 Clockwork has lots of cool functions for apps to use, but you might be wondering how you're supposed to be able to use them. Well, we've made a JS library which will hopefully make your life way easier. To add it to your app, put the following code in the `<body>` element:
