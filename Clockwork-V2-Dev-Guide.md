@@ -9,6 +9,7 @@ Apps work by simply embedding a webpage inside Clockwork. Apps are written in JS
 {
   "name": "Example",
   "desc": "An example app",
+  "longDesc": "A looooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooooong description for my example app. With [b]BBCode![/b]"
   "url": "urlhere.com",
   "encodedUrl": "no",
   "icon": "https://redstone-nw.netlify.app/assets/icon.png",
@@ -20,21 +21,25 @@ Apps work by simply embedding a webpage inside Clockwork. Apps are written in JS
 ```
 
 ### ``name`` (required)
-The name of your app.
-### ``desc``
-A short description. Required for apps on the Clockwork app store.
+The proper name of your app.
+### ``desc`` (needed to upload to store)
+A short description shown in Clockwork and the Store.
+### ``longDesc`` (needed to upload to store)
+A longer description shown on your app's page in the Clockwork Store. Not shown in Clockwork itself. Allows [b], [i], [u], [s], [h1-3], [hr] and [br] BBCodes.
 ### ``url`` (required)
 The url to the app.
 ### ``encodedUrl`` (required)
-If encoded with ClockworkEncode (found in Settings > Developer Tools) set to true/yes, otherwise set to false/no
+If encoded with ClockworkEncode (found in Settings > Developer Tools) set to true/yes, otherwise set to false/no. If you don't know what this does then just set it to false.
 ### ``icon`` (required)
 The url to the icon image. Images should be square.
-### ``author``
-The creator of the app. This is required to be your username if uploading to the Clockwork app store.
+### ``banner`` 
+The url to the image for the banner, only shown on your app page in the Store. In development...
+### ``author`` (needed to upload to store)
+The creator of the app. This must be your username if uploading to the Clockwork Store.
 ### ``version`` 
 The version of your app.
 ### ``finderTerms`` 
-An array containing alternative searchable text for the Finder tool.
+An array containing alternative searchable text for the Finder tool. Just put an array of alternative names if you don't know what this is.
 ### ``permissions`` 
 Add permissions here. If not given, it will give no permissions. Valid permissions are:
 
@@ -47,17 +52,13 @@ Add permissions here. If not given, it will give no permissions. Valid permissio
 **unsafePermissions** - allow unsafeEval(), factoryReset(), installPlugin() [IN DEVELOPMENT]
 
 ## Sideloading your new app
-As of beta16, Clockwork now has a developer mode where you can sideload apps and themes, and run Javascript code. To enter developer mode, go to the /os/?dev=true on the Clockwork instance's website. To turn it back off, just replace true with false.
+As of beta16 (UNRELEASED UPDATE), Clockwork now has a developer mode where you can sideload apps and themes, and run Javascript code. To enter developer mode, go to the /os/?dev=true on the Clockwork instance's website. To turn it back off, just replace true with false.
 
 ## Communicating with Clockwork
-Clockwork has lots of cool functions for apps to use, but you might be wondering how you're supposed to be able to use them. Well, we've made a JS library which will hopefully make your life way easier. To add it to your app, put one of theses in the `<body>` element.:
+Clockwork has lots of cool functions for apps to use, but you might be wondering how you're supposed to be able to use them. Well, we've made a JS library which will hopefully make your life way easier. To add it to your app, put the following code in the `<body>` element:
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/red-stone-network/clockwork@latest/tools/clockwork.js"></script>
-```
-
-```html
-<script src="https://allgit.rk1.us/gh/red-stone-network/clockwork@main/tools/clockwork.js"></script>
 ```
 
 To start, you'll need to create a new Clockwork communicator:
