@@ -11,6 +11,8 @@
 >
 > [Communicating with Clockwork](https://github.com/red-stone-network/clockwork/wiki/Clockwork-V2-Dev-Guide#communicating-with-clockwork)
 >
+> [Sideloading your new app](https://github.com/red-stone-network/clockwork/wiki/Clockwork-V2-Dev-Guide#sideloading-your-new-app)
+>
 > [Best Practices](https://github.com/red-stone-network/clockwork/wiki/Clockwork-V2-Dev-Guide#best-practices)
 >
 > [Troubleshooting Errors](https://github.com/red-stone-network/clockwork/wiki/Clockwork-V2-Dev-Guide#troubleshooting-errors)
