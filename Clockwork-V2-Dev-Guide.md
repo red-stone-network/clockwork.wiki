@@ -1,8 +1,3 @@
-> ---
-> # Warning: Work in Progress
-> This page is a work in progress! Info may change or be inaccurate, so be ready.
-> ________
-
 ## Creating an App
 **NOTE: Creating an app requires you to have knowledge of making websites and JSON files.**
 
